@@ -1,0 +1,225 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e6e6fa 100%);
+            color: #4b0082;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 65rem;
+            margin: 2rem auto;
+            text-align: center;
+        }
+        
+        .header {
+            margin-bottom: 2rem;
+        }
+        
+        .title {
+            font-size: 2.8rem;
+            color: #9370db;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(135deg, #9370db 0%, #ffd700 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #8a2be2;
+            font-weight: 400;
+        }
+        
+        .content-box {
+            background: linear-gradient(135deg, #9370db 0%, #ffd700 100%);
+            padding: 2.5rem;
+            border-radius: 1.2rem;
+            box-shadow: 0 1rem 3rem rgba(147, 112, 219, 0.3);
+            margin: 2rem 0;
+            color: #4b0082;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .content-box::before {
+            content: "";
+            position: absolute;
+            top: -1rem;
+            left: -1rem;
+            right: -1rem;
+            bottom: -1rem;
+            z-index: -1;
+            background: linear-gradient(135deg, #9370db 0%, #ffd700 100%);
+            filter: blur(1.5rem);
+            opacity: 0.7;
+        }
+        
+        .text-content {
+            font-size: 1.4rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .quote {
+            font-style: italic;
+            font-size: 1.6rem;
+            padding: 1.5rem;
+            border-left: 4px solid #ffd700;
+            background-color: rgba(255, 255, 255, 0.4);
+            border-radius: 0.5rem;
+            margin: 2rem 0;
+            color: #4b0082;
+        }
+        
+        .signature {
+            font-style: italic;
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            color: #6a0dad;
+            text-align: right;
+            font-weight: 600;
+        }
+        
+        .decoration {
+            position: absolute;
+            opacity: 0.2;
+            z-index: 1;
+        }
+        
+        .circle-1 {
+            width: 10rem;
+            height: 10rem;
+            background: linear-gradient(135deg, #9370db 0%, #8a2be2 100%);
+            border-radius: 50%;
+            top: -3rem;
+            left: -3rem;
+        }
+        
+        .circle-2 {
+            width: 8rem;
+            height: 8rem;
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            border-radius: 50%;
+            bottom: -2rem;
+            right: -2rem;
+        }
+        
+        .heart {
+            color: #8a2be2;
+            display: inline-block;
+            margin: 0 0.3rem;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .footer {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #9370db;
+        }
+        
+        /* Responsive para menos de 700px */
+        @media (max-width: 43.75rem) {
+            .title {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .content-box {
+                padding: 1.8rem;
+                border-radius: 1rem;
+            }
+            
+            .text-content {
+                font-size: 1.1rem;
+            }
+            
+            .quote {
+                font-size: 1.2rem;
+                padding: 1.2rem;
+            }
+            
+            .signature {
+                font-size: 1.1rem;
+            }
+            
+            .circle-1 {
+                width: 7rem;
+                height: 7rem;
+            }
+            
+            .circle-2 {
+                width: 5rem;
+                height: 5rem;
+            }
+        }
+        
+        /* Responsive para menos de 480px */
+        @media (max-width: 30rem) {
+            .title {
+                font-size: 1.8rem;
+            }
+            
+            .content-box {
+                padding: 1.5rem;
+            }
+            
+            .text-content {
+                font-size: 1rem;
+            }
+            
+            .quote {
+                font-size: 1.1rem;
+                padding: 1rem;
+            }
+        }
+
+        .botones {
+  background: linear-gradient(135deg, #6a0dad, #9b30ff); /* tonos morados */
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(106, 13, 173, 0.4);
+}
+
+.botones a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.botones:hover {
+  background: linear-gradient(135deg, #9b30ff, #6a0dad);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(155, 48, 255, 0.6);
+}
